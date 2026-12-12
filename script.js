@@ -59,7 +59,7 @@ let lbIndex = 0;
 function showLightbox(index) {
   lbIndex = (index + galleryItems.length) % galleryItems.length;
   const img = galleryItems[lbIndex].querySelector('img');
-  lbImg.src = img.src;
+  lbImg.src = img.dataset.full || img.src;
   lbImg.alt = img.alt;
   lbCount.textContent = (lbIndex + 1) + ' / ' + galleryItems.length;
 }
