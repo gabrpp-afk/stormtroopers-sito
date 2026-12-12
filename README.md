@@ -24,13 +24,13 @@ Già inseriti e funzionanti:
 - Numeri: 15 soci attivi, 35 giocate all'anno, fondazione 2025
 - Logo (header + favicon) e patch (footer) caricati e funzionanti su GitHub Pages
 - Galleria hero (3 foto `landing_photo1/2/3.jpeg`) caricata e funzionante su GitHub Pages
-- **Galleria foto** (sezione "Galleria"): 18 foto (`gallery_01…15.jpg` + le 3 della landing), griglia a colonne con ingrandimento a schermo intero (frecce, Esc, tastiera). Foto convertite in JPEG da 1800 px per il web. Al momento i video non sono presenti nel sito.
+- **Galleria foto** (sezione "Galleria"): 70 foto (`gallery_01…67.jpg` + le 3 della landing), griglia a colonne con ingrandimento a schermo intero (frecce, Esc, tastiera). Foto in JPEG da 1800 px per il web; la griglia carica le miniature da 800 px in `media/thumbs/` (lazy loading), il lightbox apre la foto grande. Al momento i video non sono presenti nel sito.
 - **Form contatti (Formspree) configurato**: Form ID `xwlkpkko` inserito in `index.html`, form attivo e funzionante
 
 ## Come aggiungere foto alla galleria
 
-1. Esportare le foto in JPEG (circa 1800 px sul lato lungo, qualità ~80) e metterle in `media/` con nome `gallery_NN.jpg`
-2. In `index.html`, nella sezione `gallery-grid`, copiare un blocco `<button class="gallery-item reveal" …>` aggiornando `data-index`, `src`, `alt`, `width` e `height`
+1. Esportare le foto in JPEG (circa 1800 px sul lato lungo, qualità ~80) e metterle in `media/` con nome `gallery_NN.jpg`, più una miniatura da 800 px con lo stesso nome in `media/thumbs/`
+2. In `index.html`, nella sezione `gallery-grid`, copiare un blocco `<button class="gallery-item reveal" …>` aggiornando `data-index`, `src` (miniatura), `data-full` (foto grande), `alt`, `width` e `height`
 3. Caricare su GitHub `index.html` e le nuove foto dentro `media/`
 
 Nessuna modifica a `script.js`: il lightbox legge in automatico tutte le foto della griglia.
@@ -71,4 +71,5 @@ Il sito è già online: https://stormairsoft.it — il form di contatto (Formspr
 
 - **16/09/2026** — verificato allineamento tra repo GitHub (branch `main`) e sito pubblicato su GitHub Pages: `index.html`, `style.css`, `script.js` coincidono, form Formspree confermato attivo e funzionante con ID `xwlkpkko`.
 - **16/10/2026** — allineati locale e GitHub (`index.html`, `style.css`, `script.js`, cartella `media/`). Rimossa la sezione video, aggiunta la galleria foto con lightbox (18 foto).
+- **12/12/2026** — aggiunte 52 nuove foto in galleria (`gallery_16…67.jpg`, scartate le sfocate) e miniature in `media/thumbs/` per alleggerire il caricamento.
 - **19/10/2026** — dominio `stormairsoft.it` collegato a GitHub Pages e funzionante.
