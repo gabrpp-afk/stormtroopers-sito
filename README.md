@@ -24,7 +24,7 @@ Già inseriti e funzionanti:
 - Numeri: 15 soci attivi, 35 giocate all'anno, fondazione 2025
 - Logo (header + favicon) e patch (footer) caricati e funzionanti su GitHub Pages
 - Galleria hero (3 foto `landing_photo1/2/3.jpeg`) caricata e funzionante su GitHub Pages
-- **Galleria foto** (sezione "Galleria"): 60 foto (`gallery_01…57.jpg` + le 3 della landing), griglia a colonne con ingrandimento a schermo intero (frecce, Esc, tastiera). Foto in JPEG da 1800 px per il web; la griglia carica le miniature da 800 px in `media/thumbs/` (lazy loading), il lightbox apre la foto grande. Al momento i video non sono presenti nel sito.
+- **Galleria foto** (sezione "Galleria"): 59 foto (`gallery_01…56.jpg` + le 3 della landing), griglia a colonne con ingrandimento a schermo intero (frecce, Esc, tastiera). Foto in JPEG da 1800 px per il web; la griglia carica le miniature da 800 px in `media/thumbs/` (lazy loading), il lightbox apre la foto grande. Al momento i video non sono presenti nel sito.
 - **Form contatti (Formspree) configurato**: Form ID `xwlkpkko` inserito in `index.html`, form attivo e funzionante
 
 ## Come aggiungere foto alla galleria
